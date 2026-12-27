@@ -1,14 +1,14 @@
 # ↪ Mathieu CHARREYRE (Matevoun) ↩
 ### 💾 Digital Self-made Man — Online since 1993 !
 
-Bienvenue sur mon profil ! Passionné d'informatique, de tech et de préservation depuis le début des années 90, je consacre une grande partie de mon temps libre à faire vivre le patrimoine numérique de manière totalement bénévole.
+Bienvenue sur mon profil ! Passionné d'informatique, de tech et de préservation depuis le début des années 90, je consacre une grande partie de mon temps libre à faire vivre le Patrimoine numérique de manière totalement bénévole.
 
 ---
 
 ## 🛠 Ce que je fais 
 
 * **👨‍💼 Activité :** Gérant bénévole du [**Domaine Saint-Antonin**](https://saint-antonin.net).
-* **🏛️ Préservation :** Président-fondateur de l'[Association **WDA**](https://wda-fr.org) (depuis 1988, nous collectons, restaurons et préservons l'histoire informatique).
+* **🏛️ Préservation :** Président-fondateur de l'[Association **WDA**](https://wda-fr.org) (depuis 1988, nous collectons, restaurons et préservons l'histoire numérique).
 * **🎮 Rétro-communauté :** Président co-fondateur du [**Club-Replugged**](https://www.club-inter.net) (Les Anciens de Club-Internet).
 
 ---
