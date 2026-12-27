@@ -7,9 +7,9 @@ Bienvenue sur mon profil ! Passionné d'informatique, de tech et de préservatio
 
 ## 🛠 Ce que je fais 
 
-* **👨‍💼 Activité :** Gérant bénévole du [Domaine Saint-Antonin](https://saint-antonin.net).
-* **🏛️ Préservation :** Président-fondateur de l'[Association WDA](https://wda-fr.org) (depuis 1988, nous collectons, restaurons et préservons l'histoire informatique).
-* **🎮 Rétro-communauté :** Président co-fondateur du [Club-Replugged](https://www.club-inter.net) (Les Anciens de Club-Internet).
+* **👨‍💼 Activité :** Gérant bénévole du [**Domaine Saint-Antonin**](https://saint-antonin.net).
+* **🏛️ Préservation :** Président-fondateur de l'[Association **WDA**](https://wda-fr.org) (depuis 1988, nous collectons, restaurons et préservons l'histoire informatique).
+* **🎮 Rétro-communauté :** Président co-fondateur du [**Club-Replugged**](https://www.club-inter.net) (Les Anciens de Club-Internet).
 
 ---
 
