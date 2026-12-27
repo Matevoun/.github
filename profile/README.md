@@ -13,6 +13,16 @@ Bienvenue sur mon profil ! Passionné d'informatique, de tech et de préservatio
 
 ---
 
+## 🧠 r3M3M83r
+
+Mémoire personnelle tenue dans un seul fichier Markdown, pour les humains et pour les modèles. J'écris le fichier. Le modèle ne l'écrit pas : Il interroge une section ou un mot-clef, pas les 4000 lignes d'un coup.
+
+* **Dépôt :** [r3M3M83r](https://github.com/Matevoun/r3M3M83r)
+* **Consultation :** [mathieu.charreyre.net/r3M3M83r](https://mathieu.charreyre.net/r3M3M83r)
+* **Carte de visite :** [mathieu.charreyre.net](https://mathieu.charreyre.net)
+
+---
+
 ## 🤍 Soutenir mes projets & l'Association WDA
 
 Le code et les outils que je partage ici (comme mes extensions de centralisation ou traductions phpBB) sont mis à disposition gratuitement.
